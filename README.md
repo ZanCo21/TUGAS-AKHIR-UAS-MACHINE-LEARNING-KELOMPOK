@@ -4,6 +4,7 @@ Kelompok 3 :
 1. Bagas Saadih 241011400812
 2. Bima Satria Wibawa 241011402723
 3. Fauzan Alghifari 241011402430
+
 Aplikasi ini adalah aplikasi prediksi nilai akhir siswa (G3) menggunakan dataset Student Performance mata pelajaran Matematika. (student-mat.csv)
 
 ## Struktur
