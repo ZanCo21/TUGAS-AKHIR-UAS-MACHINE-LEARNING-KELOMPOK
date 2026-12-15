@@ -1,6 +1,6 @@
 
 # Student Performance Prediction - Streamlit
-Kelompok 3 :
+Kelompok 4 :
 1. Bagas Saadih 241011400812
 2. Bima Satria Wibawa 241011402723
 3. Fauzan Alghifari 241011402430
