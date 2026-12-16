@@ -18,9 +18,26 @@ halaman = {
         st.Page("halaman/eda.py", title="Eksplorasi Data (EDA)", icon=":material/bar_chart:"),
     ],
     "Pengolahan & Model": [
-        st.Page("halaman/preprocessing.py", title="Preprocessing", icon=":material/tune:"),
-        st.Page("halaman/modelling.py", title="Modelling", icon=":material/model_training:"),
-        st.Page("halaman/evaluasi.py", title="Evaluasi Model", icon=":material/analytics:"),
+        st.Page(
+        "halaman/preprocessing.py",
+        title="Preprocessing",
+        icon=":material/tune:"
+    ),
+        st.Page(
+        "halaman/reduksi.py",
+        title="Reduksi Fitur",
+        icon=":material/filter_alt:"
+    ),
+        st.Page(
+        "halaman/modelling.py",
+        title="Modelling",
+        icon=":material/model_training:"
+    ),
+        st.Page(
+        "halaman/evaluasi.py",
+        title="Evaluasi Model",
+        icon=":material/analytics:"
+    ),
     ],
     "Penerapan": [
         st.Page("halaman/prediksi.py", title="Prediksi Satu Siswa", icon=":material/person_search:"),
@@ -35,7 +52,7 @@ with st.sidebar:
     st.markdown("---")
 
     st.markdown("**Disusun oleh:**")
-    st.markdown("**Kelompok 3 Student Performance**")
+    st.markdown("**Kelompok 4 Student Performance**")
 
     st.markdown("""
     1. Bagas Saadih (241011400812)
